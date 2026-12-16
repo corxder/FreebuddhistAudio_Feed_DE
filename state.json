@@ -16722,6 +16722,28 @@
    "year": 2026
   }
  },
+ "LOC7221": {
+  "checked": "2026-12-16T00:32:25+00:00",
+  "include": false,
+  "pub": "2026-12-16T00:32:25.955224+00:00",
+  "reason": "Sprache en (tagged)",
+  "record": {
+   "blurb": "Talk given by Amalashri on 2026-12-05. \r\n\r\nWhat does the Dakini reveal about the nature of Enlightenment?\r\n\r\nIn this talk, Amalashri from the London Buddhist Centre explores Vajrayogini, the Dakini, as an image of the enlightened mind. Through the symbolism of her garland of skulls, she invites us to reflect on spiritual death and rebirth, the transformation of our energies, and the possibilities that open up through spiritual friendship and embracing spiritual challenges.\r\nEnjoyed this talk? You are warmly invited to visit Buddhistisches Tor Berlin in Kreuzberg in person. Join us for meditation, Dharma talks, and courses that support practice in everyday life. \r\n\r\nFind out more at: \r\n☸️ https://buddhistisches-tor-berlin.de \r\n🏰 https://rote-burg.de \r\n📸 https://instagram.com/buddhistischestorberlin",
+   "cat_num": "LOC7221",
+   "centre": "Buddhistisches Tor Berlin",
+   "image": "/images/default-square.jpg",
+   "speaker": "Amalashri",
+   "title": "The Dakini: An Image of Enlightenment",
+   "tracks": [
+    {
+     "duration": 2181,
+     "title": "The Dakini: An Image of Enlightenment",
+     "url": "https://www.freebuddhistaudio.com/talks/mp3/l/f/mjReWb2JHaPF.mp3"
+    }
+   ],
+   "year": 2026
+  }
+ },
  "LOC734": {
   "checked": "2026-10-20T13:03:58+00:00",
   "include": true,
