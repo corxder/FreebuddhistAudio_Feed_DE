@@ -17233,6 +17233,28 @@
    "year": 2026
   }
  },
+ "LOC7239": {
+  "checked": "2026-12-31T12:29:41+00:00",
+  "include": false,
+  "pub": "2026-12-31T12:29:41.068778+00:00",
+  "reason": "Sprache en (tagged)",
+  "record": {
+   "blurb": "In 2017 a team at Google published a paper called &quot;Attention is all you need&quot;, which has become one of the founding documents of the AI revolution through which we are living. It sounds rather Buddhist, but in fact refers to a completely different sense of the word attention. As AI impacts our lives more and more, it is urgent to explore and understand the opportunities and dangers that it poses to our spiritual lives, our communities and society as a whole. In this talk Rijumati, a Dharma practitioner with a background in mathematics and computer science, will explore the challenges ahead: the existential questions arising from AI, ethics and AI, the impact on the inner life of the individual, the effect on society of relationships increasingly mediated through AI and how our Dharma practice may need to adapt in the times ahead.",
+   "cat_num": "LOC7239",
+   "centre": "West London Buddhist Centre",
+   "image": "/m/C1uh82gogrZU.jpg",
+   "speaker": "Rijumati",
+   "title": "The Ghost and the Machine: Buddhism and AI",
+   "tracks": [
+    {
+     "duration": 3167,
+     "title": "The Ghost and the Machine: Buddhism and AI",
+     "url": "https://www.freebuddhistaudio.com/talks/mp3/k/l/g22cy7AEW6kZ.mp3"
+    }
+   ],
+   "year": 2026
+  }
+ },
  "LOC734": {
   "checked": "2026-10-20T13:03:58+00:00",
   "include": true,
